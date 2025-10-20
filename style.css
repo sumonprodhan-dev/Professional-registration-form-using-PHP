@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #f1f1f1;
+}
+
+.eye_overlay{
+    position: absolute;
+    top: 45px;
+    right: 25px;
+}
+
+.eye_overlay i{
+    cursor: pointer;
+}
+
+
+.preview img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
